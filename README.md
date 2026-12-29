@@ -1,7 +1,6 @@
 # Income Classification Using LightGBM
 
-**Author:** Adrija Kundu
-**Course:** Computer Science and Engineering (CSE), 5th Semester
+**BY:** Adrija Kundu , Computer Science and Engineering , 5th Semester
 **Project type:** Supervised machine learning, binary classification
 
 ---
@@ -136,4 +135,3 @@ In Google Colab, upload `data.csv` before running. A full run took about 4 minut
 - Deploy a small demo app.
 
 ---
-✨ *Created by **Adrija Kundu**, CSE, 5th Semester*
