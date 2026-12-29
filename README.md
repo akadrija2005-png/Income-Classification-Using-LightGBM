@@ -1,4 +1,4 @@
-# 💜 Income Classification Using LightGBM
+# Income Classification Using LightGBM
 
 **Author:** Adrija Kundu
 **Course:** Computer Science and Engineering (CSE), 5th Semester
