@@ -1,6 +1,8 @@
 # Income Classification Using LightGBM
 
 **BY:** Adrija Kundu , Computer Science and Engineering , 5th Semester
+
+
 **Project type:** Supervised machine learning, binary classification
 
 ---
